@@ -188,4 +188,9 @@ export const T = {
   starToFavorite:       "★ TO FAVORITE",
   maxThree:             "MAX 3",
   hiPrefix:             "HI,",
+  you:                  "YOU",
+  riders:               "RIDERS",
+  speed:                "SPEED",
+  dist:                 "DIST",
+  time:                 "TIME",
 };
