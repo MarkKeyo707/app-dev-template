@@ -292,6 +292,25 @@ npx expo start
 # Scan QR code with Expo Go on phone
 ```
 
+### Mobile sandbox preview via ngrok
+
+To preview the sandbox on your phone without a local network:
+
+```bash
+# Terminal 1 — start sandbox
+npm start
+
+# Terminal 2 — open tunnel
+npx ngrok http 3000
+# Copy the https URL ngrok prints → open on phone
+```
+
+ngrok requires a free account + authtoken (one-time setup):
+```bash
+ngrok config add-authtoken YOUR_TOKEN
+```
+Sign up at ngrok.com. **Never paste your token into the Claude chat.**
+
 ---
 
 ## Git Commits
@@ -305,4 +324,4 @@ npx expo start
 
 ---
 
-*Last updated: 2026-03-27, end of session — guest return + auth flow complete*
+*Last updated: 2026-04-01, end of session — fixed missing T strings in RoomScreen (you, riders, speed, dist, time); bookmarked ngrok mobile preview setup*
